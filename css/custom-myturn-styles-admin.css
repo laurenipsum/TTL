@@ -101,8 +101,24 @@ div.reservation-notes { font-size: 20px !important; }
     /* target the location column (3rd td) to make it a monospace serif font for better legibility of I, l, and 1 */
     div.reservation table.table tbody tr td:nth-child(3) { font-family: monospace, serif !important; }
 
+    /* target the last three columns (empty) on each reservation table to remove them for printing */
+    div.reservation table.table thead tr th:nth-child(4), 
+    div.reservation table.table thead tr th:nth-child(5), 
+    div.reservation table.table thead tr th:nth-child(6),  
+    div.reservation table.table tbody tr td:nth-child(4), 
+    div.reservation table.table tbody tr td:nth-child(5), 
+    div.reservation table.table tbody tr td:nth-child(6), 
+    div.reservation table.table tfoot tr td:nth-child(3), /* there's a colspan=2 cell in the footer so we need to hide the third cell too */ 
+    div.reservation table.table tfoot tr td:nth-child(4), 
+    div.reservation table.table tfoot tr td:nth-child(5), 
+    div.reservation table.table tfoot tr td:nth-child(6) { display: none !important; } 
+    
+
     /* make reservation table headers bigger */
     div.reservation table thead tr th { font-size: 20px !important; }
+
+    /* hide empty row between user info and items list */ 
+    div.panel-body { display: none; }
 
     /* make alert icons bigger when printing */
     .badge-danger, .reservation-alert, .reservation-alert i {
@@ -123,6 +139,11 @@ div.reservation-notes { font-size: 20px !important; }
         font-size: 20px !important;
         max-width: 500px;
     }
+
+    /* do some other stuff to the badges */ 
+    .badge { display: inline; 
+           
+           }
 
     /* hide the email icon */
     i.fa-envelope { display: none !important; }
