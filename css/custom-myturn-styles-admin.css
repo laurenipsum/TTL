@@ -91,11 +91,23 @@ div.reservation-notes { font-size: 20px !important; }
     th.col-xs-4 { width: 55%; }
 
     /* adjust the "ID Not Verified" badge to show up inline, mostly -- using a lot of specificity because I've confused myself with where this is inheriting things from*/
+     /* make its text smaller */ 
+    div.panel-heading span.badge { font-size: 17px !important; color: #B81922 !important; vertical-align: middle !important; } 
     /* make its icon smaller and red */ 
-    div.panel-heading div.row div.col-xs-8.col-sm-9 div.row div.col-sm-5 span.badge.badge-sm.margin-left-5 i.fa.fa-id-card { line-height: 1.4rem !important; vertical-align: middle !important; } 
-    div.panel-heading div.row div.col-xs-8.col-sm-9 div.row div.col-sm-5 span.badge.badge-sm.margin-left-5 i.fa.fa-id-card :before { color: #B81922 !important; }
-    /* make its text smaller */ 
-    div.panel-heading div.row div.col-xs-8.col-sm-9 div.row div.col-sm-5 span.badge.badge-sm.margin-left-5 { font-size: 17px !important; color: #B81922 !important; vertical-align: middle !important; } 
+    div.panel-heading span.badge.badge-sm.margin-left-5 i.fa.fa-id-card { line-height: 1.4rem !important; vertical-align: middle !important; } 
+    div.panel-heading span.badge.badge-sm.margin-left-5 i.fa.fa-id-card :before { color: #B81922 !important; }
+
+    /* adjust the "ID Not Verified" badge to show up inline, mostly -- using a lot of specificity because I've confused myself with where this is inheriting things from*/
+     /* make its text and icon smaller and red */ 
+     div.panel-heading span.badge, 
+     div.panel-heading span.badge.badge-sm.margin-left-5 i.fa.fa-id-card, 
+     div.panel-heading span.badge.badge-sm.margin-left-5 i.fa.fa-id-card:before { 
+        font-size: 20px !important; 
+        color: #B81922 !important; 
+        vertical-align: middle !important; 
+        line-height: 1.4rem !important; 
+        font-weight: normal !important; } 
+   
     
     /* i don't want smalls */
     small { font-size: inherit !important; }
@@ -152,9 +164,7 @@ div.reservation-notes { font-size: 20px !important; }
     }
 
     /* do some other stuff to the badges */ 
-    .badge { display: inline; 
-           
-           }
+    .badge { display: inline; }
 
     /* hide the email icon */
     i.fa-envelope { display: none !important; }
