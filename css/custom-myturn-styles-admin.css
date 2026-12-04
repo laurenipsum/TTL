@@ -90,10 +90,12 @@ div.reservation-notes { font-size: 20px !important; }
     th.col-xs-3 { width: 15%; }
     th.col-xs-4 { width: 55%; }
 
-    /* adjust the "ID Not Verified" badge to show up inline, mostly */
-    i.fa-id-card { line-height: 1.4rem !important; vertical-align: middle !important; } 
-    i.fa-id-card:before { color: #B81922 !important; }
-    .badge .badge-sm .margin-left-5 { font-size: 17px !important; color: #B81922 !important; vertical-align: middle !important; } 
+    /* adjust the "ID Not Verified" badge to show up inline, mostly -- using a lot of specificity because I've confused myself with where this is inheriting things from*/
+    /* make its icon smaller and red */ 
+    div.panel-heading div.row div.col-xs-8.col-sm-9 div.row div.col-sm-5 span.badge.badge-sm.margin-left-5 i.fa.fa-id-card { line-height: 1.4rem !important; vertical-align: middle !important; } 
+    div.panel-heading div.row div.col-xs-8.col-sm-9 div.row div.col-sm-5 span.badge.badge-sm.margin-left-5 i.fa.fa-id-card :before { color: #B81922 !important; }
+    /* make its text smaller */ 
+    div.panel-heading div.row div.col-xs-8.col-sm-9 div.row div.col-sm-5 span.badge.badge-sm.margin-left-5 { font-size: 17px !important; color: #B81922 !important; vertical-align: middle !important; } 
     
     /* i don't want smalls */
     small { font-size: inherit !important; }
