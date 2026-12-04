@@ -1,7 +1,7 @@
 /* always present, not just in print CSS */
 
-/* hide the membership type badge */
-span .badge { display: none; }
+/* hide the membership type and the ID Verified (success) badges, but not the ID Not Verified badge */
+span .badge:not([data-original-title*="has not verified"]) { display: none; }
 
 /* hide the mailto envelope icons */
 a:has(i.fa-envelope) { display: none !important; } 
